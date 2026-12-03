@@ -1,11 +1,19 @@
 # <div align="center"> Hi, I'm Ayo Adeboyejo </div>
 
-### <div align="center"> DevOps Engineer | AWS · Kubernetes · Terraform · CI/CD · Linux · Observability | Automating Cloud-Native Software Delivery </div>
+### <div align="center"> DevOps Engineer | AWS · Kubernetes · Terraform · CI/CD · Linux · Observability </div>
 
 ## About Me
-I build reliable platforms, automate repetitive work, and make deployments faster and safer.
+Most people discover DevOps through software engineering. **_I discovered it by keeping production systems running when downtime wasn't an option_**.
 
-My background combines IT operations and modern DevOps engineering, giving me hands-on experience operating production infrastructure while continuously improving how software is delivered.
+Supporting critical live broadcast infrastructure where reliability, troubleshooting, and rapid incident response taught me something I will never forget: the best infrastructure is the infrastructure nobody notices because it simply works.
+
+Today, I combine that operations mindset with modern cloud-native engineering to build platforms that are automated, observable, secure, and scalable.
+
+### Recent Impact
+I've reduced deployment times by 79% through Jenkins-based CI/CD pipelines with integrated SonarQube and Trivy security gates. 
+I've cut mean time to recovery (MTTR) by 50% by implementing Prometheus and Grafana monitoring and alerting. 
+I build AWS infrastructure with Terraform, run containerized workloads on Kubernetes and Docker, and focus on removing manual effort wherever automation can do the job better.
+
 
 ### What I Do
 
