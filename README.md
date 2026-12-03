@@ -139,15 +139,6 @@ Provisioned a fully automated, secure AWS web-hosting platform using Infrastruct
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayo-adeboyejo&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayo-adeboyejo&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
-
----
-
 ## 📫 How to Reach Me
 
 - **LinkedIn:** [linkedin.com/in/ayodejiadeboyejo](https://linkedin.com/in/ayodejiadeboyejo)
