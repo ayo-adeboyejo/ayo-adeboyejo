@@ -1,4 +1,123 @@
-## Hi there 👋
+# <center>Hi, I'm Ayo Adeboyejo</center>
+
+### <b><center> DevOps Engineer | AWS · Kubernetes · Terraform · CI/CD · Linux · Observability </center></b>
+
+## About Me
+I build reliable platforms, automate repetitive work, and make deployments faster and safer.
+
+My background combines IT operations and modern DevOps engineering, giving me hands-on experience operating production infrastructure while continuously improving how software is delivered.
+
+### What I Do
+
+- Automate infrastructure and application deployments using Terraform, GitHub Actions, and Jenkins
+- Operate and support production Kubernetes environments
+- Build containerised applications with Docker and Kubernetes
+- Improve reliability through monitoring, alerting, and observability
+- Implement CI/CD pipelines with integrated security and quality controls
+- Manage Linux, cloud, and hybrid infrastructure environments
+- Eliminate manual operational work through automation
+
+---
+
+## Impact Highlights
+
+- Reduced deployment time by **79%** by building end-to-end CI/CD pipelines with Jenkins, SonarQube, and Trivy
+- Reduced **MTTR by 50%** through centralized Prometheus and Grafana observability platforms
+- Transformed a manually operated application into a self-healing containerised platform, increasing throughput by **3x**
+- Reduced stalled-job recovery time from **44 hours to under 60 seconds**
+- Eliminated **70% of manual media handling** across multiple production workflows through automation
+- Improved operational efficiency across **80+ production systems** by developing internal tooling and deployment automation
+- Managed hybrid infrastructure including Linux, Windows, Kubernetes, VMware, PostgreSQL, and NAS platforms
+- Support infrastructure powering major UK television productions and live broadcast environments
+
+---
+
+## Tech Stack
+
+### Cloud & Infrastructure
+https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white
+https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white
+
+### Containers & Orchestration
+https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white
+https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white
+https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white
+
+### CI/CD & Automation
+https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white
+https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white
+
+### Monitoring & Observability
+https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white
+https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white
+
+### Systems & Databases
+https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black
+https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white
+
+### DevSecOps
+https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white
+https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge
+
+---
+
+## Featured Projects
+
+### 🚀 CI/CD Pipeline for Java Application
+**Jenkins • Kubernetes • SonarQube • Trivy • Nexus • AWS**
+
+Built a production-style CI/CD pipeline that automates build, testing, security scanning, artifact management, and Kubernetes deployment.
+
+🔗 https://github.com/ayo-adeboyejo/cicd-jenkins-sonarqube-nexus-k8s-boardgame
+
+---
+
+### 🐳 FastAPI Microservices Platform
+**Docker • Nginx • PostgreSQL • AWS**
+
+Containerised multi-service application deployed with Docker Compose, featuring service isolation, reverse proxying, and persistent storage.
+
+🔗 https://github.com/ayo-adeboyejo/fastapi-microservices-dockerCompose-nginx
+
+---
+
+### ☁️ AWS Static Website Platform
+**Terraform • S3 • CloudFront • Route53 • ACM**
+
+Provisioned a fully automated, secure AWS web-hosting platform using Infrastructure as Code.
+
+🔗 https://github.com/ayo-adeboyejo/aws-terraform-projects/tree/main/aws-s3-cloudfront-webhosting-terraform
+
+---
+
+## Current Focus
+
+- Kubernetes Operations
+- AWS Platform Engineering
+- Infrastructure as Code
+- Platform Reliability
+- Observability Engineering
+- DevSecOps
+- Cloud Architecture
+
+---
+
+## Certifications
+
+✅ Microsoft Certified: Azure Administrator Associate  
+✅ CompTIA Linux+  
+✅ CompTIA Network+  
+✅ CompTIA A+
+
+---
+
+## Let's Connect
+
+- LinkedIn: https://linkedin.com/in/ayodejiadeboyejo
+- Email: ae.adeboyejo@gmail.com
+
+> "Automation is not about replacing people. It's about removing repetitive work so engineers can focus on solving meaningful problems."
+
 
 <!--
 **ayo-adeboyejo/ayo-adeboyejo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
