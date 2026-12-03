@@ -1,6 +1,6 @@
-# <center>Hi, I'm Ayo Adeboyejo</center>
+# <div align="center"> Hi, I'm Ayo Adeboyejo </div>
 
-### <b><center> DevOps Engineer | AWS · Kubernetes · Terraform · CI/CD · Linux · Observability </center></b>
+### <div align="center"> DevOps Engineer | AWS · Kubernetes · Terraform · CI/CD · Linux · Observability </div>
 
 ## About Me
 I build reliable platforms, automate repetitive work, and make deployments faster and safer.
