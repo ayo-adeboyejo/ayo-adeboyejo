@@ -11,7 +11,7 @@
 
 ## About Me
 
-Most people discover DevOps through software engineering. **_I discovered it by keeping production systems running when downtime wasn't an option._**
+> "Most people discover DevOps through software engineering. **_I discovered it by keeping production systems running when downtime wasn't an option._**"
 
 Years of supporting live broadcast infrastructure, where reliability, fast troubleshooting and rapid incident response are non-negotiable, taught me something I will never forget: **the best infrastructure is the infrastructure nobody notices, because it simply works.**
 
