@@ -12,10 +12,8 @@ Today, I combine that operations mindset with modern cloud-native engineering to
 ### Recent Impact
 * Transformed a manually operated broadcast media application into a self-healing, containerised platform with Git-based version control, PostgreSQL, Docker Compose, health checks, automated updates, and systemd service management, delivering 3x higher throughput.
 * Drive the reliability, availability, and operational performance of a large-scale Kubernetes platform supporting 200+ production deployments, StatefulSets, and persistent storage workloads.
-* Improved operational efficiency across 80+ production systems by creating LinkVault, a single access portal for system links and password hints, and implementing automated deployment pipelines with GitHub Actions. 
 * Reduced deployment times by 79% through Jenkins-based CI/CD pipelines with integrated SonarQube and Trivy security gates. 
 * Reduced **MTTR by 50%** through centralized Prometheus and Grafana observability platforms
-
 
 ### What I Do
 
@@ -27,11 +25,8 @@ Today, I combine that operations mindset with modern cloud-native engineering to
 - Manage Linux, cloud, and hybrid infrastructure environments
 - Eliminate manual operational work through automation
 
----
-
 ## Tech Stack
 
----
 
 ## Featured Projects
 
