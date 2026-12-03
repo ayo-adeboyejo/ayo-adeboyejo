@@ -10,6 +10,19 @@ Supporting critical live broadcast infrastructure where reliability, troubleshoo
 Today, I combine that operations mindset with modern cloud-native engineering to build platforms that are automated, observable, secure, and scalable.
 
 ### Recent Impact
+* Transformed a manually operated broadcast media application into a self-healing, containerised platform with Git-based version control, PostgreSQL, Docker Compose, health checks, automated updates, and systemd service management, delivering 3x higher throughput and reducing stalled-job recovery from 44 hours to under 60 seconds.
+
+* Drive the reliability, availability, and operational performance of a large-scale Kubernetes platform supporting 200+ production deployments, StatefulSets, and persistent storage workloads.
+
+* Improved operational efficiency across 80+ production systems by creating LinkVault, a single access portal for system links and password hints, and implementing automated deployment pipelines with GitHub Actions. 
+
+* I've cut mean time to recovery (MTTR) by 50% by implementing Prometheus and Grafana monitoring and alerting. 
+
+
+### Before This (ACNN)
+
+
+
 I've reduced deployment times by 79% through Jenkins-based CI/CD pipelines with integrated SonarQube and Trivy security gates. 
 I've cut mean time to recovery (MTTR) by 50% by implementing Prometheus and Grafana monitoring and alerting. 
 I build AWS infrastructure with Terraform, run containerized workloads on Kubernetes and Docker, and focus on removing manual effort wherever automation can do the job better.
